@@ -1,5 +1,5 @@
-SHAREit-For-iOS
-│
-├── Dockerfile
-├── index.php
-└── (baqi images/css/js files)
+FROM php:8.2-apache
+
+COPY index.php /var/www/html/
+
+EXPOSE 80
